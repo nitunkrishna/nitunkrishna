@@ -84,6 +84,20 @@ I practice programming problems to improve my problem-solving skills and strengt
 [gmail]: mailto:nkbiswas05@gmail.com
 
 ---
+
 <div align="center">
 ⭐ Thanks for visiting my profile!
 </div>
+
+---
+
+
+## ☕ Support My Work
+
+If you find my projects helpful, consider supporting my work. Your support motivates me to build more open-source projects and contribute to the developer community.
+
+<p align="center">
+  <a href="https://www.supportkori.com/nitunkrishna" target="_blank">
+    <img src="https://img.shields.io/badge/Support%20Me-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Support Me" />
+  </a>
+</p>
