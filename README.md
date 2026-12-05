@@ -9,9 +9,7 @@
 
 </div>
 
-I'm Nitun Krishna Biswas from Narail, Bangladesh. Currently, I'm pursuing a B.Sc. (Engg.) in Computer Science and Engineering at Mawlana Bhashani Science and Technology University.
-
-I enjoy turning ideas into practical products and learning something new with every project.
+I'm Nitun Krishna Biswas from Narail, Bangladesh. Currently, I'm pursuing a B.Sc. (Engg.) in Computer Science and Engineering at Mawlana Bhashani Science and Technology University. I like turning small, real problems into working software, and I use competitive programming to sharpen my problem solving. I'm aiming for a career in software engineering.
 - Currently building and exploring software projects
 - Always learning, experimenting, and growing
 - Open to collaboration and knowledge sharing
@@ -55,7 +53,7 @@ Cover page template for submitting Assignments, Lab Reports, Project and Thesis 
 
 🔗 [View Project](https://github.com/nitunkrishna/coverpage)
 <p align="center">
-  <a href="nitunkrishna.github.io/coverpage/">Visit Coverpage</a>
+  <a href="https://nitunkrishna.github.io/coverpage/">Visit CoverPage</a>
 </p>
 
 ### 🔢 CppCalc-C++ Console Calculator
