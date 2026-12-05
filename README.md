@@ -94,7 +94,7 @@ I practice programming problems to improve my problem-solving skills and strengt
 
 ## ☕ Support My Work
 
-If you find my projects helpful, consider supporting my work. Your support motivates me to build more open-source projects and contribute to the developer community.
+If you find my work helpful, consider supporting my work. Your support motivates me to build more open-source projects and contribute to the developer community.
 
 <p align="center">
   <a href="https://www.supportkori.com/nitunkrishna" target="_blank">
