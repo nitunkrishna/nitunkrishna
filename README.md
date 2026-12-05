@@ -12,11 +12,10 @@
 I'm Nitun Krishna Biswas from Narail, Bangladesh. Currently, I'm pursuing a B.Sc. (Engg.) in Computer Science and Engineering at Mawlana Bhashani Science and Technology University.
 
 I enjoy turning ideas into practical products and learning something new with every project.
-
-- 🔭 Currently building and exploring software projects
-- 🌱 Always learning, experimenting, and growing
-- 🤝 Open to collaboration and knowledge sharing
-- 💡 Interested in creating useful tools and impactful applications
+- Currently building and exploring software projects
+- Always learning, experimenting, and growing
+- Open to collaboration and knowledge sharing
+- Interested in creating useful tools and impactful applications
 
 ## 🚀 Currently Learning
 
