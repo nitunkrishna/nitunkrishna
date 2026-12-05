@@ -1,10 +1,22 @@
-# Hi there! 👋 I'm Nitun Krishna Biswas
+<div align="center">
+  
+# 👋Hi there! I'm Nitun Krishna Biswas
 
-🎓 **CSE Undergraduate Student | Aspiring Software Engineer**
+### Builder • Problem Solver • Lifelong Learner
+
+[![GitHub followers](https://img.shields.io/github/followers/nitunkrishna?style=social)](https://github.com/nitunkrishna)
+[![Profile views](https://komarev.com/ghpvc/?username=nitunkrishna&color=blue&style=flat)](https://github.com/nitunkrishna)
+
+</div>
 
 I'm Nitun Krishna Biswas from Narail, Bangladesh. Currently, I'm pursuing a B.Sc. (Engg.) in Computer Science and Engineering at Mawlana Bhashani Science and Technology University.
 
-I'm passionate about programming, problem-solving, and software development. I have a foundational knowledge of C and C++ and am continuously learning new technologies to improve my skills.
+I enjoy turning ideas into practical products and learning something new with every project.
+
+- 🔭 Currently building and exploring software projects
+- 🌱 Always learning, experimenting, and growing
+- 🤝 Open to collaboration and knowledge sharing
+- 💡 Interested in creating useful tools and impactful applications
 
 ## 🚀 Currently Learning
 
@@ -16,9 +28,25 @@ I'm passionate about programming, problem-solving, and software development. I h
 
 ## 🛠️ Technical Skills
 
-- **Languages:** C, C++
-- **Web Technologies:** HTML, CSS
-- **Tools:** Git, GitHub, VS Code
+### 💻 Programming Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,php&theme=dark" />
+</p>
+
+### 🌐 Web Technologies
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" />
+</p>
+
+### 🗄️ Databases
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,oracle&theme=dark" />
+</p>
+
+### ⚙️ Tools & Platforms
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,docker&theme=dark" />
+</p>
 
 ## 📂 Projects
 
@@ -62,12 +90,16 @@ I practice programming problems to improve my problem-solving skills and strengt
 [codechef]: https://www.codechef.com/users/nitunkrishna
 [hackerrank]: https://www.hackerrank.com/profile/nitunkrishna
 
-## 🎯 Goals
+## 📊 GitHub Overview
 
-- Strengthen my knowledge of Data Structures and Algorithms.
-- Build practical software development projects.
-- Improve my problem-solving skills.
-- Become a skilled Software Engineer.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nitunkrishna&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nitunkrishna&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nitunkrishna&theme=tokyonight&hide_border=true" />
+</p>
 
 ## 🌐 Connect with Me
 
