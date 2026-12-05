@@ -50,17 +50,20 @@ I enjoy turning ideas into practical products and learning something new with ev
 
 ## 📂 Projects
 
+### 💾 CoverPage
+
+Cover page template for submitting Assignments, Lab Reports, Project and Thesis Proposals to the respected teachers of MBSTU.
+
+🔗 [View Project](https://github.com/nitunkrishna/coverpage)
+<p align="center">
+  <a href="nitunkrishna.github.io/coverpage/">Visit Coverpage</a>
+</p>
+
 ### 🔢 CppCalc-C++ Console Calculator
 
 A multi-file C++ console calculator with floating-point operations, input validation, and exception handling.
 
 🔗 [View Project](https://github.com/nitunkrishna/CppCalc)
-
-### 🚌 Bus Reservation System in C  
-
-A console-based Bus Reservation System built in C using structures, file handling, and binary data storage.
-
-🔗 [View Project](https://github.com/nitunkrishna/Bus-Reservation-System-C)
 
 ---
 
