@@ -33,3 +33,14 @@ A multi-file C++ console calculator with floating-point operations, input valida
 A multi-file console-based Student Management System built in C using structures, functions and multi-file handling. 
 
 🔗 [View Project](https://github.com/nitunkrishna/Student-Management-System-C)
+
+---
+
+### 💾 CoverPage
+
+Cover page template for submitting Assignments, Lab Reports, Project and Thesis Proposals to the respected teachers of MBSTU.
+
+🔗 [View Project](https://github.com/nitunkrishna/coverpage)
+<p align="center">
+  <a href="nitunkrishna.github.io/coverpage/">Visit Coverpage</a>
+</p>
